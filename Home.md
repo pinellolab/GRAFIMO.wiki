@@ -12,13 +12,13 @@ GRAFIMO (GRAph-based Finding of Individual Motif Occurrences) is a command-line 
 - [Required softwares and dependencies](https://github.com/InfOmics/GRAFIMO/wiki/Required-softwares-and-dependencies)
 - [Install GRAFIMO via pip](https://github.com/InfOmics/GRAFIMO/wiki/install-GRAFIMO-via-pip)
 - [Install GRAFIMO via source code](https://github.com/InfOmics/GRAFIMO/wiki/Install-GRAFIMO-via-source-code)
-- [Install GRAFIMO via Bioconda](https://github.com/InfOmics/GRAFIMO/wiki/Install-GRAFIMO-via-Bioconda)
+- [Install GRAFIMO via Bioconda]
 - [Use GRAFIMO via Docker](https://github.com/InfOmics/GRAFIMO/wiki/Use-GRAFIMO-via-Docker)
 
 # Running GRAFIMO
 **Looking for an hands-on tutorial? Check out our practical [tutorials](https://github.com/InfOmics/GRAFIMO/tree/master/tutorials)**.
 
-In this section will be presented how to run GRAFIMO and some advanced options. Here we assume that the genome variation graph (VG) has been built constructing a VG for each chromosome. **If you have a single whole genome variation graph, substitute `-d` argument with `-g` followed by the path to your whole genome VG**. If you do not have a genome variation graph, [here](https://github.com/InfOmics/GRAFIMO/wiki/Building-genome-variation-graphs-(VGs)-with-GRAFIMO) is described how to construct it with GRAFIMO.
+In this section will be presented how to run GRAFIMO and some advanced options. Here we assume that the genome variation graph (VG) has been built constructing a VG for each chromosome. **If you have a single whole genome variation graph, substitute `-d` argument with `-g` followed by the path to your whole genome VG**. If you do not have a genome variation graph, [here](https://github.com/pinellolab/GRAFIMO/wiki/Building-genome-variation-graphs-(VGs)-with-GRAFIMO) is described how to construct it with GRAFIMO.
 
 Note that in both cases the XG and GBWT indexes must be stored in the same location.
 
