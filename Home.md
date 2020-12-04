@@ -1,6 +1,6 @@
 # Welcome to the GRAFIMO wiki!
 
-**In a hurry? Check out our [Quickstart](https://github.com/InfOmics/GRAFIMO/wiki/Quickstart) guide**
+**In a hurry? Check out our [Quickstart](https://github.com/pinellolab/GRAFIMO/wiki/Quickstart) guide**
 
 Regulatory proteins, such as Transcription Factors (TFs), are key genomic elements which promote or reduce the expression of genes by binding short, evolutionary conserved DNA sequences, often referred to as *motifs*. Mutations occurring in DNA motifs have been shown to have deleterious effects on the transcriptional landscape of the cell (Li & Ovcharenko, 2015; Guo *et al.*, 2018). The recent introduction of Genome Variation Graphs (VG) (Garrison *et al.*, 2018) allowed to represent in a single and efficient data-structure the genomic variation present within a population of individuals. 
 
