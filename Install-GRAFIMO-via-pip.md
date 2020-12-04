@@ -1,4 +1,4 @@
-Before install GRAFIMO be sure all the requirements listed in [Required softwares and dependencies ](https://github.com/InfOmics/GRAFIMO/wiki/Required-softwares-and-dependencies) have been satisfied.
+Before install GRAFIMO be sure all the requirements listed in [Required softwares and dependencies ](https://github.com/pinellolab/GRAFIMO/wiki/Required-softwares-and-dependencies) have been satisfied.
 
 Once all the requirements are satisfied, GRAFIMO can be installed via pip by typing:
 ```
