@@ -16,13 +16,13 @@ GRAFIMO (GRAph-based Finding of Individual Motif Occurrences) is a command-line 
 - [Use GRAFIMO via Docker](https://github.com/InfOmics/GRAFIMO/wiki/Use-GRAFIMO-via-Docker)
 
 # Running GRAFIMO
-**Looking for an hands-on tutorial? Check out our practical [tutorials](https://github.com/InfOmics/GRAFIMO/tree/master/tutorials)**.
+**Looking for an hands-on tutorial? Check out our practical [tutorials](https://github.com/pinellolab/GRAFIMO/tree/master/tutorials)**.
 
 In this section will be presented how to run GRAFIMO and some advanced options. Here we assume that the genome variation graph (VG) has been built constructing a VG for each chromosome. **If you have a single whole genome variation graph, substitute `-d` argument with `-g` followed by the path to your whole genome VG**. If you do not have a genome variation graph, [here](https://github.com/pinellolab/GRAFIMO/wiki/Building-genome-variation-graphs-(VGs)-with-GRAFIMO) is described how to construct it with GRAFIMO.
 
 Note that in both cases the XG and GBWT indexes must be stored in the same location.
 
-Doubts on building genomes as single whole genome variation graph or constructing a VG for each chromosome? Check out our [discussion](https://github.com/InfOmics/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F).
+Doubts on building genomes as single whole genome variation graph or constructing a VG for each chromosome? Check out our [discussion](https://github.com/pinellolab/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F).
 
 ## Input
 GRAFIMO requires three mandatory arguments:
@@ -52,7 +52,7 @@ Assume that our background distribution has been written in a file named `bg_nt`
 ```
 grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /path/to/my/bed/file -k path/to/bg_nt
 ```
-For an example of background files accepted by GRAFIMO, take a look at [`bg_nt`](https://github.com/InfOmics/GRAFIMO/blob/master/tutorials/findmotif_tutorial/data/bg_nt) in `tutorials/findmotif_tutorial/data` directory.
+For an example of background files accepted by GRAFIMO, take a look at [`bg_nt`](https://github.com/pinellolab/GRAFIMO/blob/master/tutorials/findmotif_tutorial/data/bg_nt) in `tutorials/findmotif_tutorial/data` directory.
 
 
 ### Setting thresholds on motif occurrences statistical significance
@@ -102,7 +102,7 @@ grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /
 
 ### Setting the number of cores
 
-By default, GRAFIMO will use all available cores. As discussed [here](https://github.com/InfOmics/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F), the user can set a smaller number of used cores, in order to limit the amount of required resources. For example, to run GRAFIMO using just four cores, we type
+By default, GRAFIMO will use all available cores. As discussed [here](https://github.com/pinellolab/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F), the user can set a smaller number of used cores, in order to limit the amount of required resources. For example, to run GRAFIMO using just four cores, we type
 ```
 grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /path/to/my/bed/file --cores 4
 ```
