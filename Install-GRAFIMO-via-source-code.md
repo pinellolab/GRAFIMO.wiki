@@ -1,4 +1,4 @@
-Once all the requirements listed in [Required softwares and dependencies ](https://github.com/InfOmics/GRAFIMO/wiki/Required-softwares-and-dependencies) are satisfied, the user can build GRAFIMO from source code.
+Once all the requirements listed in [Required softwares and dependencies ](https://github.com/pinellolab/GRAFIMO/wiki/Required-softwares-and-dependencies) are satisfied, the user can build GRAFIMO from source code.
 
 To build GRAFIMO from source the user should ensure to have `git` installed ([https://github.com/git-guides/install-git](https://github.com/git-guides/install-git)), in order to clone GRAFIMO github repository. 
 
