@@ -36,7 +36,7 @@ To run GRAFIMO from command-line
 grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /path/to/my/bed/file
 ```
 
-By default GRAFIMO will create a directory in the current location called `grafimo_out_PID_MOTIFID`, containing the results. For further details on result files see **[Results description](https://github.com/InfOmics/GRAFIMO/wiki#results-description)** section.
+By default GRAFIMO will create a directory in the current location called `grafimo_out_PID_MOTIFID`, containing the results. For further details on result files see **[Results description](https://github.com/pinellolab/GRAFIMO/wiki#results-description)** section.
 
 ## Advanced options
 ### Using background distributions
