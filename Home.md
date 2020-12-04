@@ -10,7 +10,7 @@ GRAFIMO (GRAph-based Finding of Individual Motif Occurrences) is a command-line 
 
 # Before you start
 - [Required softwares and dependencies](https://github.com/InfOmics/GRAFIMO/wiki/Required-softwares-and-dependencies)
-- [Install GRAFIMO via pip](https://github.com/InfOmics/GRAFIMO/wiki/install-GRAFIMO-via-pip)
+- [Install GRAFIMO via pip](https://github.com/pinellolab/GRAFIMO/wiki/install-GRAFIMO-via-pip)
 - [Install GRAFIMO via source code](https://github.com/InfOmics/GRAFIMO/wiki/Install-GRAFIMO-via-source-code)
 - [Install GRAFIMO via Bioconda (linux users only)](https://github.com/pinellolab/GRAFIMO/wiki/Install-GRAFIMO-via-Bioconda-(Linux-users-only))
 - [Use GRAFIMO via Docker](https://github.com/InfOmics/GRAFIMO/wiki/Use-GRAFIMO-via-Docker)
