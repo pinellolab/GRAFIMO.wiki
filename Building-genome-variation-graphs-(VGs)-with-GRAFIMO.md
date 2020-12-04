@@ -1,6 +1,6 @@
 GRAFIMO allows also to build a genome variation graph from the user data. To construct the VG are required a **genome reference (in FASTA format)** and a **VCF file containing the genomic variants** to enrich the reference sequence.
 
-**GRAFIMO builds the genome variation graph by constructing a VG for each chromosome**. As discussed [here](https://github.com/InfOmics/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F), this allows a faster and more efficient motif search on the genome variation graph. This building choice is also suggested by VG developers.
+**GRAFIMO builds the genome variation graph by constructing a VG for each chromosome**. As discussed [here](https://github.com/pinellolab/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F), this allows a faster and more efficient motif search on the genome variation graph. This building choice is also suggested by VG developers.
 
 GRAFIMO will construct the XG and the GBWT index for each chromosome. The XG and GBWT indexes allow a faster and **haplotype-aware** motif search on VG.
 
