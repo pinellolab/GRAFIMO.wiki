@@ -27,7 +27,7 @@ Doubts on building genomes as single whole genome variation graph or constructin
 ## Input
 GRAFIMO requires three mandatory arguments:
 - **path to a directory containing the chromosomes VGs** (XG and GBWT indexes) or **path to the whole genome variation graph** (XG and GBWT indexes). See [VG's wiki](https://github.com/vgteam/vg/wiki/) for further details on XG and GBWT indexes.  
-- **path to PWM motif file** in [MEME or JASPAR format](https://github.com/InfOmics/GRAFIMO/wiki/Which-file-format-for-motifs%3F)
+- **path to PWM motif file** in [MEME or JASPAR format](https://github.com/pinellolab/GRAFIMO/wiki/Which-file-format-for-motifs%3F)
 - **[BED file](https://genome.ucsc.edu/FAQ/FAQformat.html#format1) containing a set of genomic regions**, where GRAFIMO will search the potential motif occurrences
 
 ## Run
