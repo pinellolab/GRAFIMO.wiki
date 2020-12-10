@@ -10,11 +10,11 @@ To test the image is correctly running type:
 ```
 docker run -i pinellolab/grafimo grafimo -h
 ```
-If the help is correctly displayed, then the image has been correctly pulled
+If the help is correctly displayed, then the image has been correctly pulled.
 
 To build GRAFIMO Docker image from scratch, the user should clone or download GRAFIMO's github repository:
 ```
-git clone https://github.com/InfOmics/GRAFIMO.git
+git clone https://github.com/pinellolab/GRAFIMO.git
 cd GRAFIMO
 ```
 and build the image:
