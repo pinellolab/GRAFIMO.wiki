@@ -4,7 +4,7 @@ To build GRAFIMO from source the user should ensure to have `git` installed ([ht
 
 First, let's clone GRAFIMO github repository and access it:
 ```
-git clone https://github.com/InfOmics/GRAFIMO.git 
+git clone https://github.com/pinellolab/GRAFIMO.git 
 cd GRAFIMO
 ```
 
