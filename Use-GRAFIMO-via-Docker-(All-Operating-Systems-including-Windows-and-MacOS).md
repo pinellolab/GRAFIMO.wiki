@@ -6,7 +6,7 @@ To pull the pre-built Docker image:
 ```
 docker pull pinellolab/grafimo
 ```
-To test the image is correctly running type:
+To test if the image is correctly running, type:
 ```
 docker run -i pinellolab/grafimo grafimo -h
 ```
