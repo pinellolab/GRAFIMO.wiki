@@ -17,7 +17,7 @@ To build GRAFIMO are used `setuptools` and `wheel`. The user should make sure he
 python3 -m pip install --user --upgrade setuptools wheel
 ```
 
-GRAFIMO depends on some Python packages. If the user's machine does not satisfy the dependencies, building GRAFIMO from source and via pip they should be automatically solved.  
+GRAFIMO depends on some Python packages. If the dependencies are not satisfied, by building GRAFIMO from source and via pip they should be automatically solved.  
 
 To install all the required packages:
 ```
