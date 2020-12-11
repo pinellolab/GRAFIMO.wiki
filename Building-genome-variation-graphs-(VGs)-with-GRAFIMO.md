@@ -1,12 +1,12 @@
 GRAFIMO allows also to build a genome variation graph from the user data. To construct the VG are required a **genome reference (in FASTA format)** and a **VCF file containing the genomic variants** to enrich the reference sequence.
 
-**GRAFIMO builds the genome variation graph by constructing a VG for each chromosome**. As discussed [here](https://github.com/pinellolab/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F), this allows a faster and more efficient motif search on the genome variation graph. This building choice is also suggested by VG developers.
+**GRAFIMO builds the genome variation graph by constructing a VG for each chromosome**. As discussed [here](https://github.com/pinellolab/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F), this allows a faster and more efficient motif search on the genome variation graph. This genome variation graph building method is also suggested by VG developers.
 
 GRAFIMO will construct the XG and the GBWT index for each chromosome. The XG and GBWT indexes allow a faster and **haplotype-aware** motif search on VG.
 
 Note that **building the genome VG using 1000 Genomes Project data will take several hours**. Please refer to [VG's wiki](https://github.com/vgteam/vg/wiki/Index-Construction) for the fastest construction and indexing methods. 
 
-Before attempting to build the VG **it is very important to make sure that the chromosome names in the VCF and in the reference FASTA sequence headers match**. For example, if in the VCF the chromosome 1 is named `1`, the header of chromosome 1 sequence on the reference FASTA file should be `>1` and not `>chr1`.
+Before attempting to build the VG **it is very important to make sure that the chromosome names in the VCF and in the reference FASTA sequence headers match**. For example, if in the VCF the chromosome 1 is named `1`, the header of chromosome 1 sequence on the reference FASTA file should be `>1`, and not `>chr1`.
 
 To build a VG with GRAFIMO, type
 ```
