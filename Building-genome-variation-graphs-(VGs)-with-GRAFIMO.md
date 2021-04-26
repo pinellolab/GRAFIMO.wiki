@@ -6,7 +6,7 @@ GRAFIMO will construct the XG and the GBWT index for each chromosome. The XG and
 
 Note that **building the genome VG using 1000 Genomes Project data will take several hours**. Please refer to [VG's wiki](https://github.com/vgteam/vg/wiki/Index-Construction) for the fastest construction and indexing methods. 
 
-Before attempting to build the VG **it is very important to make sure that the chromosome names in the VCF and in the reference FASTA sequence headers match**. For example, if in the VCF the chromosome 1 is named `1`, the header of chromosome 1 sequence on the reference FASTA file should be `>1`, and not `>chr1`.
+Before attempting to build the VG **it is fundamental to make sure that the chromosome names in the VCF and in the reference FASTA sequence headers match**. For example, if in the VCF chromosome 1 is named `1`, the header of chromosome 1 sequence on the reference FASTA file should be `>1`, and not `>chr1`.
 
 To build a VG with GRAFIMO, type
 ```
