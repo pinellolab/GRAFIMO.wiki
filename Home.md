@@ -79,7 +79,7 @@ grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /
 
 It is possible to limit GRAFIMO search for potential motif occurrences to a subset of chromosomes by using the `-c` option. Let us assume we are interested only in what is happening on chr2, chr10 and chrX. In order to do this, we call GRAFIMO from command-line with
 ```
-grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /path/to/my/bed/file -c 2 10 X
+grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /path/to/my/bed/file --chroms-find 2 10 X
 ```
 
 ### Setting output options
